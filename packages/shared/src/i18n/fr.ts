@@ -1360,7 +1360,7 @@ export const fr = {
     },
     menuBar: {
       title: "Masquer automatiquement la barre de menus",
-      description: "Masque la barre de menus de la fenêtre par défaut. Appuyez sur Alt pour l'afficher si nécessaire.",
+      description: "Masque la barre de menus de la fenêtre par défaut. Utilisez le raccourci dédié (Alt + 0 par défaut) pour l'afficher ou la masquer.",
       aria: "Masquer automatiquement la barre de menus de la fenêtre",
       saveFailed: "Impossible d'enregistrer ce paramètre."
     },
@@ -2210,7 +2210,7 @@ export const fr = {
       builtin: "Agent intégré",
       builtinHint: "Utilise les services de modèles et les outils configurés ci-dessous.",
       local: "Agent local (ACP)",
-      localHint: "Se connecte à un agent local via ACP et lui accorde automatiquement un accès en lecture et écriture aux notes du compte actuel.",
+      localHint: "Se connecte à un agent local via ACP, accorde l'accès en lecture et écriture aux notes du compte actuel et alimente aussi la génération IA des plugins desktop.",
       adapter: "Agent",
       codex: "Codex",
       antigravity: "Antigravity",
@@ -2252,6 +2252,11 @@ export const fr = {
       openClawNotFound: "CLI OpenClaw introuvable",
       openClawMissingHint: "Installez le CLI OpenClaw et démarrez sa passerelle, puis vérifiez la connexion.",
       openClawNoteAccessHint: "Pour accéder aux notes, configurez EdgeEver MCP dans OpenClaw Gateway et confirmez l'instance et le compte.",
+      openCode: "OpenCode",
+      openCodeNotFound: "CLI opencode introuvable",
+      openCodeMissingHint: "opencode intègre ACP nativement. Installez d'abord opencode (v0.15.10 ou ultérieur) ; EdgeEver utilise la commande opencode locale, sans téléchargement d'adaptateur séparé.",
+      openCodeCredentialsRequired: "Non connecté / identifiants manquants",
+      openCodeLoginHint: "Exécutez opencode auth login dans votre terminal pour vous connecter à votre fournisseur de modèles, puis revérifiez la connexion.",
       hermesAgentNotFound: "CLI Hermes Agent introuvable",
       hermesAgentMissingHint: "Installez Hermes Agent avec son option ACP et assurez-vous que hermes acp --check réussit.",
       hermesAgentSetupHint: "Configurez un fournisseur de modèle et connectez-vous via Hermes (par exemple, exécutez hermes model), puis vérifiez à nouveau la connexion.",
@@ -2745,6 +2750,9 @@ export const fr = {
       },
       toggleSidebar: {
         label: "Afficher/masquer la barre latérale"
+      },
+      toggleMenuBar: {
+        label: "Afficher/masquer la barre de menus"
       },
       focusTitle: {
         label: "Cibler le titre de la note"
@@ -3588,6 +3596,7 @@ export const fr = {
     independentHostingNotice: "Contenu hébergé de manière indépendante par ce site",
     demoDisabled: "Le partage public est désactivé dans l’environnement de démonstration.",
     readOnly: "Partage en lecture seule",
+    wideContent: "Contenu élargi",
     publicLoading: "Chargement de la note partagée…",
     publicUpdated: "Modifiée {{time}}",
     publicUnavailable: "Cette note partagée est indisponible",

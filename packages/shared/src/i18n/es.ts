@@ -1360,7 +1360,7 @@ export const es = {
     },
     "menuBar": {
       "title": "Ocultar barra de menú automáticamente",
-      "description": "Oculta la barra de menú de la ventana de forma predeterminada. Pulsa Alt para mostrarla cuando la necesites.",
+      "description": "Oculta la barra de menú de la ventana de forma predeterminada. Usa el atajo de barra de menú (Alt + 0 por defecto) para mostrarla u ocultarla.",
       "aria": "Ocultar automáticamente la barra de menú de la ventana",
       "saveFailed": "No se pudo guardar esta configuración."
     },
@@ -2210,7 +2210,7 @@ export const es = {
       "builtin": "Agente integrado",
       "builtinHint": "Usa los servicios de modelos y herramientas configurados abajo.",
       "local": "Agente local (ACP)",
-      "localHint": "Se conecta a un agente local mediante ACP y otorga automáticamente acceso de lectura y escritura a las notas de la cuenta actual.",
+      "localHint": "Se conecta a un agente local mediante ACP, otorga acceso de lectura y escritura a las notas de la cuenta actual y también impulsa la generación con IA de los plugins de escritorio.",
       "adapter": "Agente",
       "codex": "Codex",
       "antigravity": "Antigravity",
@@ -2252,6 +2252,11 @@ export const es = {
       "openClawNotFound": "CLI de OpenClaw no encontrado",
       "openClawMissingHint": "Instala el CLI de OpenClaw e inicia su Gateway, luego comprueba la conexión.",
       "openClawNoteAccessHint": "Para acceder a las notas, configura EdgeEver MCP en OpenClaw Gateway y confirma la instancia y la cuenta.",
+      "openCode": "OpenCode",
+      "openCodeNotFound": "No se encontró el CLI de opencode",
+      "openCodeMissingHint": "opencode incluye ACP de forma nativa. Instala primero opencode (v0.15.10 o superior); EdgeEver usa el comando opencode local, sin necesidad de descargar un adaptador aparte.",
+      "openCodeCredentialsRequired": "Sesión no iniciada / faltan credenciales",
+      "openCodeLoginHint": "Ejecuta opencode auth login en tu terminal para iniciar sesión con tu proveedor de modelos y vuelve a comprobar la conexión.",
       "hermesAgentNotFound": "CLI de Hermes Agent no encontrado",
       "hermesAgentMissingHint": "Instala Hermes Agent con su complemento ACP y asegúrate de que hermes acp --check funcione correctamente.",
       "hermesAgentSetupHint": "Configura un proveedor de modelos e inicia sesión a través de Hermes (por ejemplo, ejecuta hermes model), luego vuelve a comprobar la conexión.",
@@ -2745,6 +2750,9 @@ export const es = {
       },
       "toggleSidebar": {
         "label": "Mostrar/ocultar barra lateral"
+      },
+      "toggleMenuBar": {
+        "label": "Mostrar/ocultar barra de menú"
       },
       "focusTitle": {
         "label": "Enfocar título de la nota"
@@ -3588,6 +3596,7 @@ export const es = {
     "independentHostingNotice": "El contenido es alojado de forma independiente por este sitio",
     "demoDisabled": "El uso compartido público está desactivado en el entorno de demostración.",
     "readOnly": "Compartido de solo lectura",
+    "wideContent": "Contenido ancho",
     "publicLoading": "Cargando nota compartida",
     "publicUpdated": "Actualizada {{time}}",
     "publicUnavailable": "Esta nota compartida no está disponible",

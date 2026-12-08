@@ -1360,7 +1360,7 @@ export const de = {
     },
     "menuBar": {
       "title": "Menüleiste automatisch ausblenden",
-      "description": "Fenster-Menüleiste standardmäßig ausblenden. Drücken Sie Alt, um sie bei Bedarf anzuzeigen.",
+      "description": "Fenster-Menüleiste standardmäßig ausblenden. Zum Ein- oder Ausblenden das Tastenkürzel (Standard: Alt + 0) verwenden.",
       "aria": "Fenster-Menüleiste automatisch ausblenden",
       "saveFailed": "Diese Einstellung konnte nicht gespeichert werden."
     },
@@ -2210,7 +2210,7 @@ export const de = {
       "builtin": "Integrierter Agent",
       "builtinHint": "Verwendet die unten konfigurierten Modelldienste und Tools.",
       "local": "Lokaler Agent (ACP)",
-      "localHint": "Verbindet sich über ACP mit einem lokalen Agenten und gewährt automatisch Lese- und Schreibzugriff auf Notizen des aktuellen Kontos.",
+      "localHint": "Verbindet sich über ACP mit einem lokalen Agenten, gewährt Lese- und Schreibzugriff auf Notizen des aktuellen Kontos und übernimmt die KI-Generierung von Desktop-Plugins.",
       "adapter": "Agent",
       "codex": "Codex",
       "antigravity": "Antigravity",
@@ -2252,6 +2252,11 @@ export const de = {
       "openClawNotFound": "OpenClaw-CLI nicht gefunden",
       "openClawMissingHint": "Installieren Sie die OpenClaw-CLI und starten Sie deren Gateway. Prüfen Sie anschließend die Verbindung.",
       "openClawNoteAccessHint": "Um auf Notizen zuzugreifen, konfigurieren Sie EdgeEver MCP im OpenClaw Gateway und bestätigen Sie Instanz und Konto.",
+      "openCode": "OpenCode",
+      "openCodeNotFound": "opencode-CLI nicht gefunden",
+      "openCodeMissingHint": "opencode bringt ACP bereits mit. Installieren Sie zunächst opencode (v0.15.10 oder neuer); EdgeEver verwendet den lokalen opencode-Befehl, ein separater Adapter-Download ist nicht nötig.",
+      "openCodeCredentialsRequired": "Nicht angemeldet / Anmeldeinformationen fehlen",
+      "openCodeLoginHint": "Führen Sie im Terminal „opencode auth login“ aus, um sich beim Modellanbieter anzumelden, und prüfen Sie anschließend die Verbindung erneut.",
       "hermesAgentNotFound": "Hermes Agent-CLI nicht gefunden",
       "hermesAgentMissingHint": "Installieren Sie Hermes Agent mit dem ACP-Zusatz und stellen Sie sicher, dass hermes acp --check erfolgreich ausgeführt wird.",
       "hermesAgentSetupHint": "Konfigurieren Sie einen Modellanbieter und melden Sie sich über Hermes an (führen Sie z. B. hermes model aus). Prüfen Sie die Verbindung danach erneut.",
@@ -2745,6 +2750,9 @@ export const de = {
       },
       "toggleSidebar": {
         "label": "Seitenleiste ein-/ausblenden"
+      },
+      "toggleMenuBar": {
+        "label": "Menüleiste ein-/ausblenden"
       },
       "focusTitle": {
         "label": "Notiztitel fokussieren"
@@ -3588,6 +3596,7 @@ export const de = {
     "independentHostingNotice": "Inhalte werden unabhängig von dieser Website gehostet",
     "demoDisabled": "Öffentliches Teilen ist in der Demo-Umgebung deaktiviert.",
     "readOnly": "Schreibgeschützte Freigabe",
+    "wideContent": "Breite Ansicht",
     "publicLoading": "Freigegebene Notiz wird geladen",
     "publicUpdated": "Aktualisiert {{time}}",
     "publicUnavailable": "Diese freigegebene Notiz ist nicht verfügbar",
